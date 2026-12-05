@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Vipin Bhardwaj — Aspiring AI Software Engineer" width="100%"/>
+<img src="assets/banner.svg" alt="Vipin — Aspiring AI Software Engineer" width="100%"/>
 
 <br/>
 
