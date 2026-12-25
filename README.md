@@ -44,8 +44,9 @@ I'm Vipin, a Computer Science undergraduate interested in building useful produc
 
 ## Experience & learning
 
-- **Data Analytics with AI Internship** — IBM SkillsBuild, AICTE and BharatCares | Aug–Sep 2026
-- **Artificial Intelligence Virtual Internship** — NASSCOM, IBM and PBEL
+- **IBM SkillsBuild Data Analytics with AI Internship** — IBM SkillsBuild, AICTE and BharatCares | 6 weeks, 17 Aug – 30 Sep 2026
+- **Web Development Internship** — Codomax Digital Solutions | July 2026
+- **Artificial Intelligence Virtual Internship** — NASSCOM and IBM | July–August 2025
 
 Selected learning credentials: Python (GUVI), Cloud Computing (Infosys), YUVA AI (TCS iON), Data Structures & Algorithms (Skill Up), and Generative AI (SJF).
 
