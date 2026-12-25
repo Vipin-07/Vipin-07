@@ -27,8 +27,8 @@ I'm Vipin, a Computer Science undergraduate interested in building useful produc
 | :--- | :--- | :--- |
 | [**AlgoVerse**](https://github.com/Vipin-07/AlgoVerse) · [Live](https://algoverseweb.xyz/) | An interactive DSA learning platform with graph lessons, examples, quizzes and practice feedback. | HTML, CSS, JavaScript, Node.js |
 | [**Aria — AI Voice Sales Bot**](https://github.com/Vipin-07/ai-voice-sales-bot) · [Live](https://ai-voice-sales-bot-mu.vercel.app/) | A bilingual voice and text sales-assistant prototype with transcripts, call summaries and locally stored history. | JavaScript, Groq API, Vercel |
-| [**Supermarket Sales Analysis**](https://github.com/Vipin-07/Supermarket-Sales-Analysis) | A Python project exploring sales patterns and customer segmentation using 1,000 synthetic transactions. | Pandas, Scikit-learn, Matplotlib |
-| [**CNN Image Classification**](https://github.com/Vipin-07/CNN-Image-Classification) | A cats-versus-dogs image classification project covering preprocessing, CNN training and evaluation plots. | Python, TensorFlow, Keras |
+| [**Supermarket Sales Analysis**](https://github.com/Vipin-07/Supermarket-Sales-Analysis) · [Report](https://github.com/Vipin-07/Supermarket-Sales-Analysis/blob/main/report/Supermarket_Sales_Analysis_Report.pdf) | A reproducible Python analysis of 1,000 synthetic transactions with sales visualization and invoice-level clustering. | Pandas, Scikit-learn, Matplotlib |
+| [**CNN Image Classification**](https://github.com/Vipin-07/CNN-Image-Classification) | A binary CNN training and custom-image prediction pipeline, with saved evaluation plots and a reproducible synthetic smoke test. | Python, TensorFlow, Keras |
 | [**Personal Portfolio**](https://github.com/Vipin-07/Vipin-portfolio) · [Live](https://vipin-07.github.io/Vipin-portfolio/) | A responsive portfolio with reusable React components and motion-driven interfaces. | React, Vite, Tailwind CSS, Framer Motion |
 
 ## Technical toolkit
