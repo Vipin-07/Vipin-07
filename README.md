@@ -4,7 +4,7 @@
 
 ### Building practical software at the intersection of AI, data and engineering
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=react&logoColor=white)](https://github.com/Vipin-07/Vipin-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=react&logoColor=white)](https://vipin-07.github.io/Vipin-portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vipin-bhardwaj-55a5a93a9/)
 [![Email](https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vipinbhardwaj0827@gmail.com)
 
@@ -29,7 +29,7 @@ I'm Vipin, a Computer Science undergraduate interested in building useful produc
 | [**Aria — AI Voice Sales Bot**](https://github.com/Vipin-07/ai-voice-sales-bot) · [Live](https://ai-voice-sales-bot-mu.vercel.app/) | A bilingual voice and text sales-assistant prototype with transcripts, call summaries and locally stored history. | JavaScript, Groq API, Vercel |
 | [**Supermarket Sales Analysis**](https://github.com/Vipin-07/Supermarket-Sales-Analysis) | A Python project exploring sales patterns and customer segmentation using 1,000 synthetic transactions. | Pandas, Scikit-learn, Matplotlib |
 | [**CNN Image Classification**](https://github.com/Vipin-07/CNN-Image-Classification) | A cats-versus-dogs image classification project covering preprocessing, CNN training and evaluation plots. | Python, TensorFlow, Keras |
-| [**Personal Portfolio**](https://github.com/Vipin-07/Vipin-portfolio) | A responsive portfolio with reusable React components and motion-driven interfaces. | React, Vite, Tailwind CSS, Framer Motion |
+| [**Personal Portfolio**](https://github.com/Vipin-07/Vipin-portfolio) · [Live](https://vipin-07.github.io/Vipin-portfolio/) | A responsive portfolio with reusable React components and motion-driven interfaces. | React, Vite, Tailwind CSS, Framer Motion |
 
 ## Technical toolkit
 
@@ -44,7 +44,7 @@ I'm Vipin, a Computer Science undergraduate interested in building useful produc
 
 ## Experience & learning
 
-- **IBM SkillsBuild Data Analytics with AI Internship** — IBM SkillsBuild, AICTE and BharatCares | 6 weeks, 17 Aug – 30 Sep 2026
+- **IBM SkillsBuild Data Analytics with AI Internship** — IBM SkillsBuild, AICTE and BharatCares | 6 weeks, 17 Aug – 30 Sep 2026 · [Certificate](https://vipin-07.github.io/Vipin-portfolio/ibm-skillsbuild-data-analytics.webp)
 - **Web Development Internship** — Codomax Digital Solutions | July 2026
 - **Artificial Intelligence Virtual Internship** — NASSCOM and IBM | July–August 2025
 
