@@ -50,6 +50,16 @@ I'm Vipin, a Computer Science undergraduate interested in building useful produc
 
 Selected learning credentials: Python (GUVI), Cloud Computing (Infosys), YUVA AI (TCS iON), Data Structures & Algorithms (Skill Up), and Generative AI (SJF).
 
+## Collaborate on my projects
+
+Curious about one of my projects? Try a live demo, share a reproducible issue, or discuss one of these small, beginner-friendly improvement ideas:
+
+- [AlgoVerse: propose a worked graph algorithm example](https://github.com/Vipin-07/AlgoVerse/issues/8)
+- [CNN Image Classification: improve evaluation documentation](https://github.com/Vipin-07/CNN-Image-Classification/issues/2)
+- [Supermarket Sales Analysis: propose a synthetic-data dictionary](https://github.com/Vipin-07/Supermarket-Sales-Analysis/issues/2)
+
+Each project contains a contribution guide with setup steps and a way to discuss changes before submitting a pull request. If the projects are useful to you, follow my profile for future updates.
+
 ## Let's connect
 
 I'm open to internships, technical collaborations and learning opportunities.
