@@ -31,6 +31,16 @@ I'm Vipin, a Computer Science undergraduate interested in building useful produc
 | [**CNN Image Classification**](https://github.com/Vipin-07/CNN-Image-Classification) | A binary CNN training and custom-image prediction pipeline, with saved evaluation plots and a reproducible synthetic smoke test. | Python, TensorFlow, Keras |
 | [**Personal Portfolio**](https://github.com/Vipin-07/Vipin-portfolio) · [Live](https://vipin-07.github.io/Vipin-portfolio/) | A responsive portfolio with reusable React components and motion-driven interfaces. | React, Vite, Tailwind CSS, Framer Motion |
 
+## Collaborate on my projects
+
+Curious about one of my projects? Try a live demo, share a reproducible issue, or discuss one of these small, beginner-friendly improvement ideas:
+
+- [AlgoVerse: propose a worked graph algorithm example](https://github.com/Vipin-07/AlgoVerse/issues/8)
+- [CNN Image Classification: improve evaluation documentation](https://github.com/Vipin-07/CNN-Image-Classification/issues/2)
+- [Supermarket Sales Analysis: propose a synthetic-data dictionary](https://github.com/Vipin-07/Supermarket-Sales-Analysis/issues/2)
+
+Start with a project’s README and contribution guide. If a project genuinely helps you, a GitHub star or a follow is a welcome way to support it. Thoughtful feedback and pull requests are especially appreciated.
+
 ## Technical toolkit
 
 **Programming:** Python, Java, C, JavaScript, HTML, CSS  
@@ -49,16 +59,6 @@ I'm Vipin, a Computer Science undergraduate interested in building useful produc
 - **Artificial Intelligence Virtual Internship** — NASSCOM and IBM | July–August 2025
 
 Selected learning credentials: Python (GUVI), Cloud Computing (Infosys), YUVA AI (TCS iON), Data Structures & Algorithms (Skill Up), and Generative AI (SJF).
-
-## Collaborate on my projects
-
-Curious about one of my projects? Try a live demo, share a reproducible issue, or discuss one of these small, beginner-friendly improvement ideas:
-
-- [AlgoVerse: propose a worked graph algorithm example](https://github.com/Vipin-07/AlgoVerse/issues/8)
-- [CNN Image Classification: improve evaluation documentation](https://github.com/Vipin-07/CNN-Image-Classification/issues/2)
-- [Supermarket Sales Analysis: propose a synthetic-data dictionary](https://github.com/Vipin-07/Supermarket-Sales-Analysis/issues/2)
-
-Each project contains a contribution guide with setup steps and a way to discuss changes before submitting a pull request. If the projects are useful to you, follow my profile for future updates.
 
 ## Let's connect
 
